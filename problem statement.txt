@@ -1,0 +1,24 @@
+1. Customer Churn Analysis
+Problem Statement
+
+A telecom company is losing customers every month. Analyze customer behavior and identify factors contributing to churn.
+
+Skills Covered
+SQL
+Python (Pandas)
+Power BI
+Statistical Analysis
+Questions to Answer
+What percentage of customers churned?
+Which contract type has the highest churn?
+Does monthly charge affect churn?
+Which customer segments are most likely to leave?
+Dataset
+
+IBM Telco Customer Churn Dataset
+
+Dashboard KPIs
+Churn Rate
+Active Customers
+Revenue Lost
+Churn by Contract Type
